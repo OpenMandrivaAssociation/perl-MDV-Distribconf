@@ -2,8 +2,8 @@
 
 Summary:	Read and write config of a Mandriva Linux distribution tree
 Name:		perl-%{dist}
-Version:	4.03
-Release:	19
+Version:	4.101
+Release:	1
 License:	GPLv2+
 Group:		Development/Perl
 Source0:	%{dist}-%{version}.tar.xz
