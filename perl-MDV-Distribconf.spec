@@ -6,7 +6,7 @@ Version:	4.101
 Release:	1
 License:	GPLv2+
 Group:		Development/Perl
-Source0:	%{dist}-%{version}.tar.xz
+Source0:	%{dist}-%{version}.tar.gz
 Url:		https://search.cpan.org/dist/%{dist}/
 BuildArch:	noarch
 BuildRequires:	make
