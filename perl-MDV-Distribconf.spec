@@ -7,7 +7,7 @@ Release:	1
 License:	GPLv2+
 Group:		Development/Perl
 Source0:	%{dist}-%{version}.tar.gz
-Url:		https://search.cpan.org/dist/%{dist}/
+Url:		https://metacpan.org/dist/MDV-Distribconf
 BuildArch:	noarch
 BuildRequires:	make
 BuildRequires:	perl(Test::More)
